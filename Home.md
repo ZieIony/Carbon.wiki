@@ -28,6 +28,10 @@ Material Design implementation for Android 2.1 and newer. This is not the exact 
  - fading edges
  - checkboxes and radiobuttons
 
+[Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
+
 [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
+
 [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
+
 [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
