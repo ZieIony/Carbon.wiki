@@ -1,0 +1,91 @@
+##### 0.7.0
+ - added ripple fade in,
+ - updated CardView,
+ - fixed edge effect color,
+ - fixed setting ripples and backgrounds,
+ - added transformations support for shadow casting,
+ - fixed rounded corners and animations on hardware accelerated devices,
+ - fixed elevation bug
+
+##### 0.6.7.2
+ - fixed issues with checkboxes and radiobuttons,
+ - added colorstatelist support to checkboxes and radiobuttons,
+ - fixed issue with z-order
+
+##### 0.6.7.1
+ - fixed issues with pagertabstrip, listview and edittext,
+ - added tab builder to pagertabstrip
+
+##### 0.6.7
+ - added CheckBox and RadioButton,
+ - added ListView, ScrollView and HorizontalScrollView with correct edge effects
+
+##### 0.6.6
+ - merged circular and bar progress, added bar modes,
+ - textAllCaps compatibility mode,
+ - added up arrow to toolbar,
+ - software shadows,
+ - added ripple to CardView,
+ - tuned calculator a bit,
+ - working on edge effects for listview and scrollview,
+ - Carbon themes extend correct Android and AppCompat themes,
+ - fixed bugs: animations for progress bars, correct text appearance handling, styles and super constructor calls
+
+##### 0.6.5
+ - added PagerTabStrip widget,
+ - started working on fading edges,
+ - added ripple sample to the animations activity,
+ - formatted the code,
+ - fixed bug with views visibility animation
+
+##### 0.6.4
+ - added GridLayout,
+ - rearranged the sample app,
+ - started working on calculator demo,
+ - added progress bar demo,
+ - added debug mode,
+ - color state list can now be passed as a filter color of SVGView,
+ - fixed bugs: uninitialized state animator list, window not attached to windowmanager
+
+##### 0.6.3.1
+ - fixed bugs: setting corners for layouts, drawing 0dp views, null hotspot
+ 
+##### 0.6.3
+ - added ripple styles, demo and more ripple settings,
+ - added state animators,
+ - cleaned up a bit,
+ - fixed bugs: setting background color, RelativeLayout's drawing
+
+##### 0.6.2
+ - added CardView and a sample,
+ - added a sample and a style for flat buttons,
+ - fixed rounded corners in layouts
+ 
+##### 0.6.1
+ - CircularProgress in and out animation,
+ - shadows improvements,
+ - elevation bugfix,
+ 
+##### 0.6.0
+ - namespace changed to just 'carbon' - less to write in xml,
+ - uploaded to Maven repository,
+ - added a sample for using the new image loading animation with Picasso
+ 
+##### 0.5.2
+ - added CircularProgress and a progress sample,
+ - tweaked light theme a bit, now it's not only gray,
+ - changed radial transition sample to show transition between a fragment and a view,
+ - updated Toolbar,
+ - SVGView color filter bugfixing
+
+##### 0.5.1
+ - added dark and light AppCompat themes,
+ - added a text appearance demo,
+ - added touch ripples to the main list of demos,
+ - changed the demo theme to light,
+ - added this readme file
+ 
+##### 0.5.0
+ - added dark and light themes,
+ - cleaned up a bit,
+ - the library is open-sourced as Carbon
