@@ -1,0 +1,5 @@
+* [Home](https://github.com/ZieIony/Carbon/wiki/Home)
+* [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
+* [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
+* [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
+* [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
