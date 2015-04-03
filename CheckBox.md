@@ -11,7 +11,6 @@ Extends `android.widget.CheckBox`. Features material check and uncheck animation
 * [carbon_rippleColor](https://github.com/ZieIony/Carbon/wiki/ripple)
 * [carbon_rippleStyle](https://github.com/ZieIony/Carbon/wiki/ripple)
 * [carbon_rippleHotspot](https://github.com/ZieIony/Carbon/wiki/ripple)
-* [carbon_cornerRadius](https://github.com/ZieIony/Carbon/wiki/corners)
 * [carbon_textStyle](https://github.com/ZieIony/Carbon/wiki/text)
 * [carbon_textAllCaps](https://github.com/ZieIony/Carbon/wiki/text)
 * [carbon_inAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
