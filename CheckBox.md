@@ -15,11 +15,7 @@ Extends `android.widget.CheckBox`. Features material check and uncheck animation
 * [carbon_textAllCaps](https://github.com/ZieIony/Carbon/wiki/text)
 * [carbon_inAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
 * [carbon_outAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
-* carbon_checkColor
-
-##### carbon_checkColor
-
-Attribute of type `color|reference` used to specify a color of the check box. Can be either a color value or a color selector.
+* [carbon_checkColor](https://github.com/ZieIony/Carbon/wiki/checkColor)
 
 ### Style
 
