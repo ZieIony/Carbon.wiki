@@ -1,6 +1,6 @@
-### CheckBox
+Extends `android.widget.CheckBox`. Features material check and uncheck animation. Can be checked immediately using `setCheckedImmediate`.
 
-Extends `android.widget.CheckBox`. Features material check and uncheck animation. Can be checked immediately using `setCheckedImmediate`. Supports the following attributes:
+### Attributes
 
 * [carbon_elevation](https://github.com/ZieIony/Carbon/wiki/elevation)
 * [carbon_touchMargin](https://github.com/ZieIony/Carbon/wiki/touchMargin)
@@ -21,7 +21,7 @@ Extends `android.widget.CheckBox`. Features material check and uncheck animation
 
 Attribute of type `color|reference` used to specify a color of the check box. Can be either a color value or a color selector.
 
-Defaults to:
+### Style
 
     <style name="carbon_CheckBox" parent="android:Widget.CompoundButton.CheckBox">
         <item name="android:paddingLeft">@dimen/carbon_padding</item>
