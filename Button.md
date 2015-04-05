@@ -1,6 +1,6 @@
 Extends `android.widget.Button`.
 
-### Attributes:
+### Attributes
 
 * [carbon_elevation](https://github.com/ZieIony/Carbon/wiki/elevation)
 * [carbon_touchMargin](https://github.com/ZieIony/Carbon/wiki/touchMargin)
