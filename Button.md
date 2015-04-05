@@ -1,6 +1,6 @@
-### Button
+Extends `android.widget.Button`.
 
-Extends `android.widget.Button`. Supports the following attributes:
+### Attributes:
 
 * [carbon_elevation](https://github.com/ZieIony/Carbon/wiki/elevation)
 * [carbon_touchMargin](https://github.com/ZieIony/Carbon/wiki/touchMargin)
@@ -17,7 +17,7 @@ Extends `android.widget.Button`. Supports the following attributes:
 * [carbon_inAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
 * [carbon_outAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
 
-Defaults to:
+### Style
 
     <style name="carbon_Button" parent="@android:style/Widget.Button">
         <item name="android:gravity">center_vertical|center_horizontal</item>
