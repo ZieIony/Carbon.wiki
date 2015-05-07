@@ -11,5 +11,6 @@
  - [Clipping](https://github.com/ZieIony/Carbon/wiki/Clipping)
 * [Architecture](https://github.com/ZieIony/Carbon/wiki/Architecture)
 * [Advanced usage](https://github.com/ZieIony/Carbon/wiki/Advanced-Usage)
+* [Migrating from AppCompat](https://github.com/ZieIony/Carbon/wiki/How-to-migrate-from-using-AppCompat-to-using-Carbon)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
 * [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
