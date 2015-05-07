@@ -16,4 +16,4 @@ To implement an elevation system you have to:
 
  - Provide a way of determining an elevation of a view. The easiest way is to add a `float elevation` field.
  - Create a comparator class used for sorting items.
- - Override the `getChildDrawingOrder' method.
+ - Override the `getChildDrawingOrder` method.
