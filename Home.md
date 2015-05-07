@@ -8,8 +8,8 @@ Material Design implementation for Android 2.1 and newer. This is not the exact 
 
 * [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
 * [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
-* [Material Design](https://github.com/ZieIony/Carbon/wiki/MaterialDesign)
+* [Material Design](https://github.com/ZieIony/Carbon/wiki/Material-Design)
 * [Architecture](https://github.com/ZieIony/Carbon/wiki/Architecture)
-* [Advanced usage](https://github.com/ZieIony/Carbon/wiki/AdvancedUsage)
+* [Advanced usage](https://github.com/ZieIony/Carbon/wiki/Advanced-Usage)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
 * [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
