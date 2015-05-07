@@ -1,3 +1,37 @@
+##### 0.8.0
+ - native shadows on 5.+
+ - RecyclerView and EditText
+ - AutoComplete demo
+ - fixed bugs with shadows and ripples
+
+##### 0.7.4
+ - clipToOutline on 5.+,
+ - added Power Menu demo,
+ - added OnInsetsChangedListener,
+ - remapped basic material colors in AppCompat theme,
+ - rewrote radial transitions,
+ - fixed bugs
+
+##### 0.7.3
+ - native ripples on 5.+,
+ - insets handling for all layouts,
+ - fixed bug with Fragment transactions,
+ - hardware accelerated rounded corners working for all versions of Android
+
+##### 0.7.2
+ - updated RippleDrawable to mimic the original one
+ - added RippleDrawable comparison and a sample for ScrimInsetsLayout
+ - SVGView can now have its size set to wrap_content
+
+##### 0.7.1
+ - added ScrimInsetsLayout,
+ - translucent StatusBar and NavigationBar,
+ - 3rd constructor for LinearLayout,
+ - added DrawerLayout and a drawer sample,
+ - ViewPager edge effects,
+ - overscroll xml attr,
+ - fixed child drawing order
+
 ##### 0.7.0
  - added ripple fade in,
  - updated CardView,
