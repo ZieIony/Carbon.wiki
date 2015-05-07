@@ -1,12 +1,14 @@
 [![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-Carbon-brightgreen.svg?style=flat)](https://android-arsenal.com/details/1/1491)&nbsp;&nbsp;
-[![Maven Central](https://img.shields.io/badge/Maven%20Central-0.7.0-brightgreen.svg)](https://oss.sonatype.org/content/groups/public/tk/zielony/carbon/0.7.0/)&nbsp;&nbsp;
+[![Maven Central](https://img.shields.io/badge/Maven%20Central-0.8.0-brightgreen.svg)](https://oss.sonatype.org/content/groups/public/tk/zielony/carbon/0.8.0/)&nbsp;&nbsp;
 [![Dropbox](https://img.shields.io/badge/Dropbox-Sample%20app-brightgreen.svg)](https://www.dropbox.com/s/qp4gu6m5so1o0df/samples.apk?raw=1)
 
 Carbon
 ================
 Material Design implementation for Android 2.1 and newer. This is not the exact copy of the Lollipop's API and features. It's a custom implementation of the most useful things as shown in the design specification. The library also features some additional non-standard extensions, like rounded corners for layouts or a Divider view for easy divider creation.
 
-* [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
 * [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
+* [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
+* [Architecture](https://github.com/ZieIony/Carbon/wiki/Architecture)
+* [Advanced usage](https://github.com/ZieIony/Carbon/wiki/AdvancedUsage)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
 * [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
