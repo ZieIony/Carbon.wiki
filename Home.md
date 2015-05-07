@@ -31,6 +31,8 @@ Material Design implementation for Android 2.1 and newer. This is not the exact 
  - EditText with floating label, character counter and pattern validation
  - Lollipop's recents list layout
 
+### Wiki
+
 * [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
 * [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
 * [Material Design](https://github.com/ZieIony/Carbon/wiki/Material-Design)
