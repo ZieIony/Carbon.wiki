@@ -18,6 +18,7 @@ Eclipse is not directly supported, but it's possible to use Carbon with Eclipse.
  - Download [.zip package](https://github.com/ZieIony/Carbon/releases) and extract it.
  - Create an Eclipse library project using that code.
  - Change the namespace, because 'carbon' is too short for Eclipse – you can change it to 'tk.zielony.carbon' for example.
+ - Add all Carbon dependencies listed in build.gradle.
  - Set this project as a dependency for your app.
 
 Alternatively you can try to use one of the Gradle/Maven plugins for Eclipse or try Android Studio – it’s pretty good and has Eclipse key shortcuts as well!
