@@ -13,4 +13,5 @@ Material Design implementation for Android 2.1 and newer. This is not the exact 
 * [Architecture](https://github.com/ZieIony/Carbon/wiki/Architecture)
 * [Advanced usage](https://github.com/ZieIony/Carbon/wiki/Advanced-Usage)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
+* [Bugs & Feature requests](https://github.com/ZieIony/Carbon/wiki/Issues)
 * [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
