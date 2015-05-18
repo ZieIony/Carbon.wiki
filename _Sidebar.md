@@ -1,4 +1,5 @@
 * [Home](https://github.com/ZieIony/Carbon/wiki/Home)
+* [About](https://github.com/ZieIony/Carbon/wiki/About)
 * [Installation](https://github.com/ZieIony/Carbon/wiki/Installation)
 * [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
  - [Button](https://github.com/ZieIony/Carbon/wiki/Button)
@@ -11,6 +12,6 @@
  - [Clipping](https://github.com/ZieIony/Carbon/wiki/Clipping)
 * [Architecture](https://github.com/ZieIony/Carbon/wiki/Architecture)
 * [Advanced usage](https://github.com/ZieIony/Carbon/wiki/Advanced-Usage)
-* [Migrating from AppCompat](https://github.com/ZieIony/Carbon/wiki/How-to-migrate-from-using-AppCompat-to-using-Carbon)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
+* [Bugs & Feature requests](https://github.com/ZieIony/Carbon/wiki/Issues)
 * [Changelog](https://github.com/ZieIony/Carbon/wiki/Changelog)
