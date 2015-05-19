@@ -1,4 +1,4 @@
-```
+```Java
 public interface CornerView {
     int getCornerRadius();
 
@@ -7,7 +7,7 @@ public interface CornerView {
 ```
 ### Implementation
 
-```
+```Java
     private int cornerRadius;
     private Path cornersMask;
     private static PorterDuffXfermode pdMode = new PorterDuffXfermode(PorterDuff.Mode.CLEAR);
