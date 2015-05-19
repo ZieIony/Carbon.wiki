@@ -30,11 +30,6 @@ public interface RippleView {
                 rippleDrawable.draw(canvas);
     }
 
-
-    // -------------------------------
-    // ripple
-    // -------------------------------
-
     private RippleDrawable rippleDrawable;
     private EmptyDrawable emptyBackground = new EmptyDrawable();
 
