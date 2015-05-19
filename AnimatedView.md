@@ -1,4 +1,4 @@
-```
+```Java
 public interface AnimatedView {
     public Animator getAnimator();
 
@@ -14,7 +14,7 @@ public interface AnimatedView {
 
 ### Implementation
 
-```
+```Java
     private AnimUtils.Style inAnim, outAnim;
     private Animator animator;
 
