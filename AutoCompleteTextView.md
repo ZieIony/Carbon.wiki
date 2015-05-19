@@ -15,6 +15,7 @@ Extends `carbon.widget.EditText`.
 * [carbon_minCharacters](https://github.com/ZieIony/Carbon/wiki/minMaxCharacters)
 * [carbon_maxCharacters](https://github.com/ZieIony/Carbon/wiki/minMaxCharacters)
 * [carbon_floatingLabel](https://github.com/ZieIony/Carbon/wiki/floatingLabel)
+* [carbon_tint](https://github.com/ZieIony/Carbon/wiki/tint)
 
 ### Style
 
