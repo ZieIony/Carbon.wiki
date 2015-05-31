@@ -1,3 +1,12 @@
+##### 0.9.0
+ - updated Snackbar: swipe to dismiss, tap outside to dismiss, dismiss listener, message queue,
+ - consistent widget tinting,
+ - custom fonts loading from xml,
+ - header for ScrollView,
+ - updated RecyclerView: header, shadows,
+ - Carbon theme uses AppCompat theme more,
+ - bugfixes
+
 ##### 0.8.0
  - native shadows on 5.+
  - RecyclerView and EditText
