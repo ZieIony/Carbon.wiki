@@ -11,6 +11,7 @@ Material Design implementation for Android 2.1 and newer. This is not the exact 
 * [Reference](https://github.com/ZieIony/Carbon/wiki/Reference)
 * [Material Design](https://github.com/ZieIony/Carbon/wiki/Material-Design)
 * [Architecture and advanced usage](https://github.com/ZieIony/Carbon/wiki/Architecture-and-advanced-usage)
+* [Carbon vs Design Support Library](https://github.com/ZieIony/Carbon/wiki/Carbon-vs-Design-Support-Library)
 * [Migrating from AppCompat](https://github.com/ZieIony/Carbon/wiki/Migrating-from-AppCompat)
 * [FAQ](https://github.com/ZieIony/Carbon/wiki/FAQ)
 * [Bugs & Feature requests](https://github.com/ZieIony/Carbon/wiki/Issues)
