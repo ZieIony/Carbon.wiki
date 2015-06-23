@@ -1,3 +1,12 @@
+##### 0.10.0
+ - view anchors for all suitable layouts
+ - pushing views with Snackbar
+ - PopupMenu
+ - Spinner
+ - Buttons / Usage sample
+ - EditText and TextView updates
+ - bugfixes
+
 ##### 0.9.0
  - updated Snackbar: swipe to dismiss, tap outside to dismiss, dismiss listener, message queue,
  - consistent widget tinting,
