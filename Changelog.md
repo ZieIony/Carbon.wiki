@@ -1,3 +1,6 @@
+##### 0.10.0.1
+ - fixed ripple redrawing
+
 ##### 0.10.0
  - view anchors for all suitable layouts
  - pushing views with Snackbar
