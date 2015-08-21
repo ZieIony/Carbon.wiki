@@ -1,3 +1,13 @@
+##### 0.10.1
+ - fixed shadows for views with rounded corners
+ - default background for FloatingActionButton
+ - fixed Android Marshmallow compatibility issue (FloatMath class)
+ - added ContextWrapper
+ - added VectorDrawable
+ - added easy SVG loading using raw resources and ImageView's src attribute
+ - added NavigationView
+ - changed SVGActionButton and ImageActionButton to FloatingActionButton
+
 ##### 0.10.0.1
  - fixed ripple redrawing
 
