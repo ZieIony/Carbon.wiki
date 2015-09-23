@@ -22,3 +22,9 @@ Eclipse is not directly supported, but it's possible to use Carbon with Eclipse.
  - Set this project as a dependency for your app.
 
 Alternatively you can try to use one of the Gradle/Maven plugins for Eclipse or try Android Studio – it’s pretty good and has Eclipse key shortcuts as well!
+
+### Recent builds
+
+There is a way to use builds which are not officially released yet. Simply use jitpack.io - a great tool for packaging and importing github repositories. For example to import commit '9e465d4f1a' apply instructions from the following link:
+
+https://jitpack.io/#ZieIony/Carbon/9e465d4f1a
