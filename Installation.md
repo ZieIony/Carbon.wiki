@@ -2,7 +2,7 @@
 
 Add the following line to dependencies:
 
-    compile 'tk.zielony:carbon:0.8.0'
+    compile 'tk.zielony:carbon:0.10.1'
     
 And these two lines to android/defaultConfig:
 
