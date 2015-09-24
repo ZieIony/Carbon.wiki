@@ -2,4 +2,4 @@ ImageView can render Bitmaps as well as SVGs. To use SVGs with ImageView put the
 
 Complex SVGs might load very(!) slow. Make certain to load them in a separate thread (either preload or load after displaying a place holder).
 
-ImageView by default animates visibility changes. To change visibility immediately change animation to Style.None or call setVisibilityImmediate().
+ImageView by default animates visibility changes. To change visibility immediately -- e.g. when using ImageView in a RecyclerView -- change animation to Style.None or call setVisibilityImmediate().
