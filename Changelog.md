@@ -1,3 +1,37 @@
+##### 0.11
+- updated build config,
+- fixed anchorGravity bug,
+- fixed svg bugs,
+- added Toolbar::getIcon/getIconView methods,
+- fixed visibility animation system,
+- fixed TransitionLayout touches,
+- added swipe to remove to RecyclerView in samples,
+- added Toolbar sample,
+- added EditText selection menu,
+- added tint to VectorDrawable,
+- added rounded corners and shadows to TextView,
+- added Lollipop handles to EditText,
+- updated samples,
+- fixed some preview errors,
+- added 'text' attribute to Toolbar,
+- fixed issue with inline Toolbar title textColor,
+- fixed wrong EditorMenu position,
+- style changes,
+- theme for EditorMenu and Snackbar,
+- updated EditorMenu,
+- updated SeekBar and RangeSeekBar,
+- fixed issue with drawing error messages before first interaction,
+- added icon attr for Toolbar,
+- added matchingView & validate listener for EditText,
+- fixed isValid method in EditText,
+- EditText uses carbon_errorColor,
+- requestDisallowInterceptTouchEvent for seek bars,
+- fixed BadParcelableException,
+- added getSelectedIndex, Spinner listener, SaveState & popup background to Spinner,
+- tablet support,
+- added color swatches,
+- changed EditText's selection handle's alpha on API < 11
+
 ##### 0.10.1
  - fixed shadows for views with rounded corners
  - default background for FloatingActionButton
