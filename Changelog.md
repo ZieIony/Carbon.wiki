@@ -1,4 +1,4 @@
-##### 0.11
+##### 0.11.0
 - updated build config,
 - fixed anchorGravity bug,
 - fixed svg bugs,
