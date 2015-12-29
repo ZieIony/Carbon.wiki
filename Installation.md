@@ -6,8 +6,12 @@ Add the following line to dependencies:
     
 And these two lines to android/defaultConfig:
 
-    renderscriptTargetApi 23
+    renderscriptTargetApi 20
     renderscriptSupportModeEnabled true
+
+RenderScript API 21+ is not supported on older platforms. Using newer API will result in compilation error:
+
+    Renderscript support mode is not currently supported with renderscript target 21+
     
 In case of any problems with these check the sample app.
 
