@@ -24,7 +24,9 @@ You have to add these lines to your android build config:
     renderscriptTargetApi 20
     renderscriptSupportModeEnabled true
     
-Carbon uses RenderScript for generating shadows. Gradle doesn't support renderscript very well, so it has to be done that way.
+Carbon uses RenderScript for generating shadows. Gradle doesn't support renderscript very well, so it has to be done that way. RenderScript API 21+ is not supported on older platforms. Using newer API will result in compilation error:
+
+    Renderscript support mode is not currently supported with renderscript target 21+
 
 ##### What is the debug mode? How to enable it?
 
