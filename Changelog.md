@@ -1,3 +1,26 @@
+##### 0.12.0
+ - fixed EditText's menu disappearing after longpress issue,
+ - fixed SeekBar's and RangeSeekBar's ripple after release/cancel,
+ - added theme for Spinner's popup,
+ - AnimatedColorStateList, animated tint for EditText,
+ - better StateAnimator,
+ - percent layouts,
+ - animations, configuration and attributes for SeekBar and RangeSeekBar,
+ - ripple with radius on Lollipop,
+ - fixed issue with custom drawing order and dispatchTouchEvent,
+ - Roboto removed from Carbon,
+ - MaxSizeView,
+ - cursor color and error color for EditText,
+ - fixed EditText's onMeasure without ScrollView issue,
+ - fixed edge effect tint for ScrollView, HorizontalScrollView and ViewPager, carbon_edgeEffectColor is now deprecated,
+ - Toolbar now extends android.support.v7.widget.Toolbar,
+ - Design Support Library widgets,
+ - added scroll bars to most popular scrollable views,
+ - started working on RTL support,
+ - TableView and TableLayout, divider for RecyclerView,
+ - fixed CircularProgressDrawable drawing outside its bounds issue,
+ - get/setLabel for EditText
+
 ##### 0.11.0
 - updated build config,
 - fixed anchorGravity bug,
