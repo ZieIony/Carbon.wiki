@@ -46,7 +46,6 @@ Here you can find the complete list of Carbon widgets. All of these extend stand
 * [carbon_textAllCaps](https://github.com/ZieIony/Carbon/wiki/text)
 * [carbon_inAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
 * [carbon_outAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
-* [carbon_textAllCaps](https://github.com/ZieIony/Carbon/wiki/textAllCaps)
 * [carbon_fontPath](https://github.com/ZieIony/Carbon/wiki/fontPath)
 * [carbon_pattern](https://github.com/ZieIony/Carbon/wiki/pattern)
 * [carbon_minCharacters](https://github.com/ZieIony/Carbon/wiki/minMaxCharacters)
