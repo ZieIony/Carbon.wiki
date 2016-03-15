@@ -28,6 +28,8 @@ Carbon uses RenderScript for generating shadows. Gradle doesn't support rendersc
 
     Renderscript support mode is not currently supported with renderscript target 21+
 
-##### What is DebugOverlay? How to enable it?
+##### What is the debug mode? How to enable it?
 
-See: [DebugOverlay](https://github.com/ZieIony/Carbon/wiki/DebugOverlay)
+Debug mode was replaced with DebugOverlay.
+
+See: [carbon_debugMode](https://github.com/ZieIony/Carbon/wiki/debugMode)
