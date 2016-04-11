@@ -15,6 +15,16 @@ RenderScript API 21+ is not supported on older platforms. Using newer API will r
     
 In case of any problems with these check the sample app.
 
+### ProGuard
+
+To use Carbon with ProGuard you have to add the following rules to ProGuard's config:
+
+    -keepclasseswithmembernames class * {
+        native <methods>;
+    }
+
+    -keep class android.support.v8.renderscript.** { *; }
+
 ### Eclipse
 
 Eclipse is not directly supported, but it's possible to use Carbon with Eclipse.
