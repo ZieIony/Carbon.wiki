@@ -15,6 +15,12 @@ RenderScript API 21+ is not supported on older platforms. Using newer API will r
     
 In case of any problems with these check the sample app.
 
+Use Carbon's themes. For example, declare your theme as:
+
+    <style name="AppTheme" parent="carbon_Theme.Light.NoActionBar"/>
+
+Carbon adds large number of widget attributes and these themes are setting them correctly. Using regular themes may result in weird errors in widget initialization methods.
+
 ### ProGuard
 
 To use Carbon with ProGuard you have to add the following rules to ProGuard's config:
