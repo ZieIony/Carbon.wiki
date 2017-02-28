@@ -2,9 +2,9 @@
 
 Add the following line to dependencies:
 
-    compile 'tk.zielony:carbon:0.13.0'
+    compile 'tk.zielony:carbon:0.14.0'
     
-And these two lines to android/defaultConfig:
+If you wish to use hardware-accelerated shadows on pre-Lollipop, add these two lines to android/defaultConfig:
 
     renderscriptTargetApi 20
     renderscriptSupportModeEnabled true
@@ -33,15 +33,7 @@ To use Carbon with ProGuard you have to add the following rules to ProGuard's co
 
 ### Eclipse
 
-Eclipse is not directly supported, but it's possible to use Carbon with Eclipse.
-
- - Download [.zip package](https://github.com/ZieIony/Carbon/releases) and extract it.
- - Create an Eclipse library project using that code.
- - Change the namespace, because 'carbon' is too short for Eclipse – you can change it to 'tk.zielony.carbon' for example.
- - Add all Carbon dependencies listed in build.gradle.
- - Set this project as a dependency for your app.
-
-Alternatively you can try to use one of the Gradle/Maven plugins for Eclipse or try Android Studio – it’s pretty good and has Eclipse key shortcuts as well!
+Eclipse is supported, please give Android Studio a shot – it’s pretty good and has Eclipse key shortcuts as well!
 
 ### Recent builds
 
