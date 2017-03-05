@@ -34,9 +34,3 @@ To use Carbon with ProGuard you have to add the following rules to ProGuard's co
 ### Eclipse
 
 Eclipse is supported, please give Android Studio a shot – it’s pretty good and has Eclipse key shortcuts as well!
-
-### Recent builds
-
-There is a way to use builds which are not officially released yet. Simply use jitpack.io - a great tool for packaging and importing github repositories. For example to import commit '9e465d4f1a' apply instructions from the following link:
-
-https://jitpack.io/#ZieIony/Carbon/9e465d4f1a
