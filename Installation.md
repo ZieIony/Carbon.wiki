@@ -3,6 +3,16 @@
 Add the following line to dependencies:
 
     compile 'tk.zielony:carbon:0.14.0'
+
+Add data binding support to build.gradle. Carbon uses data binding for carbon.component:
+
+    android {
+        ...
+
+        dataBinding {
+            enabled = true
+        }
+    }
     
 If you wish to use hardware-accelerated shadows on pre-Lollipop, add these two lines to android/defaultConfig:
 
