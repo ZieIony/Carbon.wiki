@@ -1,17 +1,40 @@
-Carbon is a Material Design implementation for Android 2.2 and newer. This is not the exact copy of the Lollipop's API and features. It's a custom implementation of the most useful things as shown in the design specification. The library also features some additional non-standard extensions, like rounded corners for layouts or a Divider view for easy divider creation.
+Material Design implementation for Android 4.0 and newer. This is not the exact copy of the Lollipop's API and features. It's a custom implementation of the most useful things as shown in the design specification. Carbon tries to:
+
+ - make things easier (specify cornerRadius='dp' instead of creating an xml and/or a ViewOutlineProvider)
+ - make it all work and look the same on all APIs (like CheckBox's left padding)
+ - really backport features (don't use gradients for shadows!)
+ - fix Android's everlasting bugs (TextAllCaps breaks spans)
 
 ### Features
- - Realtime, animated shadows.
- - The touch ripple.
- - An elevation system (changing z order changes view rendering order).
- - True rounded corners.
- - SVG rendering.
- - Text appearances, sizes, colors and many more useful definitions.
- - Custom fonts for text components.
- - Predefined animation styles and visibility change animations.
- - State animators.
 
-### Why use Carbon?
- - Carbon extends standard Android classes, so it can be mixed freely with any widgets and themes.
- - On Lollipop Carbon uses native shadows, ripples and clipping.
- - Carbon offers good performance and quality on all platforms back to Froyo.
+##### Android 4.x
+
+ - generated, animated shadows with elevation system
+ - the touch ripple
+ - rounded corners with content clipping
+ - circular reveal
+ - theme xml attribute
+ - widget and drawable tinting
+
+##### All APIs
+
+ - simple to use xml attributes for corners and ripples
+ - colored shadows
+ - brightness/saturadion fade
+ - SVG support (with transformations, text, gradients, etc.)
+ 
+###### Useful extensions and bugfixes
+
+ - html text
+ - percent layouts, anchors, colored insets
+ - view stroke
+ - visibility animations
+ - ttf/otf fonts
+ - text auto size
+ - TextMarker
+
+##### Material constants, widgets and components
+
+ - colors, dimensions, typography
+ - ready-to-use rows and adapters for RecyclerView
+ - DropDown, FloatingActionMenu, RangeSeekBar, ExpandableRecyclerView, FlowLayout, TableView
