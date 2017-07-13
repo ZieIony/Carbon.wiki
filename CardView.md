@@ -1,38 +1,17 @@
-Extends `carbon.widget.LinearLayout`.
+![Button](https://github.com/ZieIony/Carbon/blob/master/images/wiki/cardview.png)
 
-### Attributes
+A card is nothing more than a layout with certain elevation and corner radius. Carbon doesn't have a CardView widget. Instead it provides a style, which can be used with any layout using _`style`_ attribute.
 
-* [carbon_elevation](https://github.com/ZieIony/Carbon/wiki/elevation)
-
-* [carbon_touchMargin](https://github.com/ZieIony/Carbon/wiki/touchMargin)
-* [carbon_touchMarginTop](https://github.com/ZieIony/Carbon/wiki/touchMargin)
-* [carbon_touchMarginBottom](https://github.com/ZieIony/Carbon/wiki/touchMargin)
-* [carbon_touchMarginLeft](https://github.com/ZieIony/Carbon/wiki/touchMargin)
-* [carbon_touchMarginRight](https://github.com/ZieIony/Carbon/wiki/touchMargin)
-
-* [carbon_insetColor](https://github.com/ZieIony/Carbon/wiki/inset)
-* [carbon_inset](https://github.com/ZieIony/Carbon/wiki/inset)
-* [carbon_insetTop](https://github.com/ZieIony/Carbon/wiki/inset)
-* [carbon_insetBottom](https://github.com/ZieIony/Carbon/wiki/inset)
-* [carbon_insetLeft](https://github.com/ZieIony/Carbon/wiki/inset)
-* [carbon_insetRight](https://github.com/ZieIony/Carbon/wiki/inset)
-
-* [carbon_rippleColor](https://github.com/ZieIony/Carbon/wiki/ripple)
-* [carbon_rippleStyle](https://github.com/ZieIony/Carbon/wiki/ripple)
-* [carbon_rippleHotspot](https://github.com/ZieIony/Carbon/wiki/ripple)
-
-* [carbon_cornerRadius](https://github.com/ZieIony/Carbon/wiki/corners)
-
-* [carbon_inAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
-* [carbon_outAnimation](https://github.com/ZieIony/Carbon/wiki/visibilityAnimation)
-
-* [carbon_debugMode](https://github.com/ZieIony/Carbon/wiki/debugMode)
+    <carbon.widget.FrameLayout
+        style="@style/carbon_CardView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
 
 ### Style
 
-    <style name="carbon_CardView" parent="carbon_LinearLayout">
+    <style name="carbon_CardView" parent="carbon_Layout">
         <item name="android:background">?attr/carbon_colorBackground</item>
-        <item name="carbon_elevation">2dp</item>
-        <item name="carbon_cornerRadius">20dp</item>
-        <item name="android:layout_margin">@dimen/carbon_paddingHalf</item>
+        <item name="carbon_elevation">@dimen/carbon_elevationCard</item>
+        <item name="carbon_cornerRadius">2dp</item>
+        <item name="android:layout_margin">@dimen/carbon_marginHalf</item>
     </style>
