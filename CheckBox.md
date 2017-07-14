@@ -1,5 +1,7 @@
 _Extends [`carbon.widget.TextView`](https://github.com/ZieIony/Carbon/wiki/TextView). [JavaDoc](http://zieiony.github.io/Carbon/javadoc/index.html?carbon/widget/CheckBox.html)_
 
+![CheckBoxes](https://github.com/ZieIony/Carbon/blob/master/images/wiki/checkboxes.png)
+
 Features material check and uncheck animation.
 
 ### Styles
