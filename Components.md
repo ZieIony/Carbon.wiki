@@ -8,7 +8,6 @@ recycler.setLayoutManager(new LinearLayoutManager(this));
 
 RowListAdapter<Serializable> adapter = new RowListAdapter<>(DefaultIconEditTextItem.class, IconEditTextRow::new);
 adapter.addFactory(PaddingItem.class, PaddingRow::new);
-adapter.addFactory(String.class, parent -> new DataBindingComponent<>(parent, R.layout.row_description));
 adapter.addFactory(DividerItem.class, DividerRow::new);
 adapter.addFactory(DefaultIconPasswordItem.class, IconPasswordRow::new);
 adapter.addFactory(DefaultIconDropDownItem.class, IconDropDownRow::new);
@@ -16,7 +15,6 @@ recycler.setAdapter(adapter);
 
 adapter.setItems(Arrays.asList(
         new PaddingItem(getResources().getDimensionPixelSize(R.dimen.carbon_paddingHalf)),
-        "Forms such as registration screen can be easily created with reusable components and a recycler",
         new DefaultIconEditTextItem(new VectorDrawable(getResources(), R.raw.profile), "login", ""),
         new DefaultIconEditTextItem(new VectorDrawable(getResources(), R.raw.email), "email", ""),
         new DefaultIconPasswordItem(new VectorDrawable(getResources(), R.raw.lock), "password", ""),
@@ -24,6 +22,8 @@ adapter.setItems(Arrays.asList(
         new DefaultIconDropDownItem<>(new VectorDrawable(getResources(), R.raw.gender), "sex", new String[]{"Male", "Female"}, "Male"),
         new PaddingItem(getResources().getDimensionPixelSize(R.dimen.carbon_paddingHalf))));
 ```
+
+![Registration form](https://github.com/ZieIony/Carbon/blob/master/images/wiki/registrationform.png)
 
 ### Components
 
