@@ -2,7 +2,7 @@
 
 Here you can find the complete list of Carbon widgets. Most of these extend standard Android views and layouts, so it's possible to freely mix them with other libraries in code and xml.
 
-* [AutoCompleteTextView](https://github.com/ZieIony/Carbon/wiki/AutoCompleteTextView)
+* [AutoCompleteEditText](https://github.com/ZieIony/Carbon/wiki/AutoCompleteEditText)
 * [AutoCompleteLayout](https://github.com/ZieIony/Carbon/wiki/AutoCompleteLayout)
 * [BottomBar](https://github.com/ZieIony/Carbon/wiki/BottomBar)
 * [Button](https://github.com/ZieIony/Carbon/wiki/Button)
