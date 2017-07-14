@@ -1,4 +1,4 @@
-_Extends [`android.widget.Button`](https://developer.android.com/reference/android/widget/Button.html). See [JavaDoc](http://zieiony.github.io/Carbon/javadoc/carbon/widget/Button.html)_
+_Extends [`android.widget.Button`](https://developer.android.com/reference/android/widget/Button.html). See [JavaDoc](http://zieiony.github.io/Carbon/javadoc/index.html?carbon/widget/Button.html)_
 
 ![Button](https://github.com/ZieIony/Carbon/blob/master/images/wiki/buttons.png)
 
