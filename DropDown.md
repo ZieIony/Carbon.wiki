@@ -4,7 +4,7 @@ _Extends [`carbon.widget.EditText`](https://github.com/ZieIony/Carbon/wiki/EditT
 
 Alternative to Android's Spinner. Shows menu matching the selected item.
 
-### Attributes
+### Attribute
 
 * carbon_popupTheme
 
