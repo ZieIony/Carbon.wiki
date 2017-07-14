@@ -1,5 +1,7 @@
 _Extends [`carbon.widget.LinearLayout`](https://github.com/ZieIony/Carbon/wiki/LinearLayout). [JavaDoc](http://zieiony.github.io/Carbon/javadoc/index.html?carbon/widget/Chip.html)_
 
+![Chips](https://github.com/ZieIony/Carbon/blob/master/images/wiki/chips.png)
+
 Simple Chip widget with an icon and a close button.
 
 ### Attributes
