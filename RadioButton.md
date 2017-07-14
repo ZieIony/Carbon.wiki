@@ -3,7 +3,7 @@ _Extends [`carbon.widget.TextView`](https://github.com/ZieIony/Carbon/wiki/TextV
 ### Styles
 
 ```xml
-<style name="carbon_RadioButton" parent="Widget.AppCompat.CompoundButton.RadioButton">
+<style name="carbon_RadioButton" parent="carbon_TextView">
     <item name="android:paddingLeft">12dp</item>
     <item name="android:paddingStart" tools:targetApi="jelly_bean_mr1">12dp</item>
     <item name="carbon_rippleColor">@null</item>
