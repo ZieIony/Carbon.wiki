@@ -2,7 +2,7 @@
 
 Add the following line to dependencies:
 
-    compile 'tk.zielony:carbon:0.15.0'
+    compile 'tk.zielony:carbon:0.15.0.1'
 
 Add data binding support to build.gradle. Carbon uses data binding for carbon.component:
 
