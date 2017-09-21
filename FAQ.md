@@ -21,16 +21,6 @@ If you wish, you can copy RippleDrawable.java to your project and integrate it w
 ##### Can you add [put your feature name here]?
 If it's possible and reasonable, sure! Just let me know.
 
-##### The shadows aren't working. It says something about the RenderScript
-You have to add these lines to your android build config:
-
-    renderscriptTargetApi 20
-    renderscriptSupportModeEnabled true
-    
-Carbon uses RenderScript for generating shadows. Gradle doesn't support renderscript very well, so it has to be done that way. RenderScript API 21+ is not supported on older platforms. Using newer API will result in compilation error:
-
-    Renderscript support mode is not currently supported with renderscript target 21+
-
 ##### The shadows aren't working in one of my layouts
 Make sure that your layout's root/parent is a carbon.widget.*Layout. Shadows are drawn by parent layouts, not by views.
 
