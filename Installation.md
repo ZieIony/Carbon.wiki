@@ -43,7 +43,7 @@ Carbon adds large number of widget attributes and these themes are setting them 
 
 ### ProGuard
 
-To use Carbon with ProGuard you have to add the following rules to ProGuard's config:
+To use Carbon with ProGuard add the following rules to ProGuard's config:
 
 ```
 -keepclasseswithmembernames class * {
@@ -51,6 +51,13 @@ To use Carbon with ProGuard you have to add the following rules to ProGuard's co
 }
 
 -keep class android.support.v8.renderscript.** { *; }
+
+-dontwarn carbon.BR
+-dontwarn carbon.internal**
+-dontwarn java.lang.invoke**
+
+-dontwarn android.databinding.**
+-keep class android.databinding.** { *; }
 ```
 
 ### Eclipse
