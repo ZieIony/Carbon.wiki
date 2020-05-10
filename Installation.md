@@ -5,18 +5,6 @@ Add the following line to dependencies:
 ```
 api 'tk.zielony:carbon:0.16.0.1'
 ```
-
-Add data binding support to build.gradle. Carbon uses data binding for carbon.component:
-
-```
-android {
-    ...
-
-    dataBinding {
-        enabled = true
-    }
-}
-```
  
 Carbon uses Java 1.8. Add language compatibility options to build.gradle:
 
