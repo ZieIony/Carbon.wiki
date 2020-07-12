@@ -1,5 +1,7 @@
 ### Android Studio
 
+##### Maven
+
 Add the following line to dependencies:
 
 ```
@@ -17,7 +19,18 @@ android {
     }
 }
 ```
- 
+
+To use Carbon with ProGuard add the following rules to ProGuard's config:
+
+```
+-dontwarn carbon.BR
+-dontwarn carbon.internal**
+-dontwarn java.lang.invoke**
+
+-dontwarn android.databinding.**
+-keep class android.databinding.** { *; }
+```
+
 Carbon uses Java 1.8. Add language compatibility options to build.gradle:
 
 ```
@@ -31,34 +44,21 @@ android {
 }
 ```
 
-In case of any problems with these check the sample app.
-
 Use Carbon's themes. For example, declare your theme as:
 
 ```xml
 <style name="AppTheme" parent="carbon_Theme.Light.NoActionBar"/>
 ```
 
-Carbon adds large number of widget attributes and these themes are setting them correctly. Using regular themes may result in weird errors in widget initialization methods.
+Carbon adds a large number of widget attributes and these themes are setting them correctly. Using regular themes may result in weird errors in widget initialization methods.
 
-### ProGuard
+##### Nightly builds (current: 0.17.0)
 
-To use Carbon with ProGuard add the following rules to ProGuard's config:
+Visit JitPack and follow the "How to" for the latest commit: https://jitpack.io/#ZieIony/carbon
 
-```
--keepclasseswithmembernames class * {
-    native <methods>;
-}
+Version 0.17.0 doesn't require data binding nor related ProGuard rules.
 
--keep class android.support.v8.renderscript.** { *; }
-
--dontwarn carbon.BR
--dontwarn carbon.internal**
--dontwarn java.lang.invoke**
-
--dontwarn android.databinding.**
--keep class android.databinding.** { *; }
-```
+In case of any problems with these check the sample app.
 
 ### Eclipse
 
